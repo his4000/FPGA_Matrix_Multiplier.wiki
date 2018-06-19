@@ -47,14 +47,13 @@
 * Only parallel calculation using 64 PEs
 * FPGA execution time: 100 usec
 * Off-chip memory communication time: 875 usec
-* ****Total: 975 usec
-
+* **Total: 975 usec**
 2. 16-bit fixed point
 * No pipelining
 * No DMA
 * FPGA execution time: 129 usec
 * Off-chip memory communication time: 196 usec
-* ****Total: 325 usec
+* **Total: 325 usec**
 
 3. 8-bit fixed point
 * Full optimization
@@ -62,4 +61,4 @@
 * Change 16-bit to 8-bit overhead: 42 usec
 * DMA time: 74 usec
 * Off-chip memory communication time: 13 usec
-* ****Total: 151 usec
+* **Total: 151 usec**
